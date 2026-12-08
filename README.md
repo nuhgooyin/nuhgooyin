@@ -7,7 +7,7 @@ Reproduced and extended DONUT-NLL on the Waymo Open Motion dataset. Raised mAP 0
 Decodes handwritten text from motor-cortex recordings with a 3M-parameter GRU trained with CTC loss, no language model. 3.16% character error rate on held-out trials, noise augmentation cut error on held-out recording blocks from 36.7% to 9.3%.
 
 **[AutoDocs](https://github.com/CSC392-CSC492-Building-AI-ML-systems/educational-AI-agent)**: Python, Hugging Face Transformers, LoRA  
-Converts a recorded terminal session into a tree of goals and sub-goals, each with an annotation, plus a reproducible Dockerfile. Built from a chain of LoRA-fine-tuned DeepSeek-R1-Distill 8B models and parsers. Team of 5 with the Human Feedback Foundation; presented at Microsoft Canada HQ. [Showcase](https://www.utm.utoronto.ca/math-cs-stats/news/utm-computer-science-students-present-microsoft-headquarters).
+Converts a recorded terminal session into a tree of goals and sub-goals, each with an annotation, plus a reproducible Dockerfile. Built from a chain of LoRA-fine-tuned DeepSeek-R1-Distill 8B models and parsers. Team of 5 with the Human Feedback Foundation; presented at Microsoft Canada HQ.
 
 **[Bloodlines: The Vietnam War](https://github.com/nuhgooyin/Bloodlines-The-Vietnam-War)**: Paradox script (Clausewitz engine)  
 Steam Workshop mod for HOI4: 17,000+ subscribers, 57,000+ unique visitors, 94% positive across 292 ratings. [Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=1952898975)
