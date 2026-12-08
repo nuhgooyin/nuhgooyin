@@ -10,7 +10,7 @@ Decodes handwritten text from motor-cortex recordings with a 3M-parameter GRU tr
 Converts a recorded terminal session into a tree of goals and sub-goals, each with an annotation, plus a reproducible Dockerfile. Built from a chain of LoRA-fine-tuned DeepSeek-R1-Distill 8B models and parsers. Team of 5 with the Human Feedback Foundation; presented at Microsoft Canada HQ.
 
 **[Bloodlines: The Vietnam War](https://github.com/nuhgooyin/Bloodlines-The-Vietnam-War)**: Paradox script (Clausewitz engine)  
-Game modification for Hearts of Iron IV: 17,000+ subscribers, 57,000+ unique visitors, 94% positive across 292 ratings. [Game mod page](https://steamcommunity.com/sharedfiles/filedetails/?id=1952898975)
+Game modification for Hearts of Iron IV: 17,000+ subscribers, 57,000+ unique visitors, 94% positive across 292 ratings.
 
 ## Systems & Low-Level
 
